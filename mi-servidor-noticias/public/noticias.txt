@@ -1,0 +1,4 @@
+Avances en la exploracion de Marte|La mision internacional "Ares VII" logro hoy con exito el primer despliegue de una base modular en suelo marciano. Este hito marca el comienzo de la presencia humana semipermanente en el planeta rojo. Los cientificos confirmaron que los sistemas de generacion de oxigeno estan funcionando al 95% de su capacidad, permitiendo sonar con una colonia estable para finales de la decada.
+Nuevas tendencias en Desarrollo Web|El desarrollo web ha girado hacia arquitecturas mas livianas y el uso intensivo de renderizado del lado del servidor (SSR). Con el crecimiento de dispositivos moviles en zonas con baja conectividad, la optimizacion del rendimiento y el uso de cache se han vuelto prioridades absolutas para los arquitectos de software. El objetivo actual es lograr tiempos de carga menores a 2 segundos.
+
+
