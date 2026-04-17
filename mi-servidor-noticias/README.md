@@ -75,6 +75,7 @@ Bloque E: Persistencia
 Las noticias se guardan en noticias.txt usando:
     •	fs.appendFile() → agrega nuevas noticias
     •	fs.readFile() → lee todas las noticias
+    
 Cada noticia se guarda en formato: Titulo|Contenido
 
 ⮞Punto 4: Repositorio
